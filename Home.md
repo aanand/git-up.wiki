@@ -1,2 +1,2 @@
 # git-up
-This is git-up wiki.
+This wiki is empty.
